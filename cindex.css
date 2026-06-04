@@ -1,0 +1,23 @@
+.body{
+    text-align: center;
+    background-image: url("pics/station.jpeg");
+    background-size: cover;
+    color: white;
+    text-shadow: 2px 2px 4px rgb(247, 0, 255);
+}
+
+.button{
+    color: white;
+    padding: 5px 10px;
+    border: 2px solid white;
+    border-radius: 5px;
+    font-size: 20px;
+}
+
+#increment-btn{
+    background-color: maroon;
+}
+
+#save-btn{
+    background-color: purple;
+}
